@@ -7,7 +7,7 @@ Stavím weby, aplikace a AI automatizace pro reálné klienty.
 
 - [SakoCamp](https://sakocamp.cz/) – web a logo pro letní fotbalový kemp
 - [manyads.agency](https://manyads.agency/) – moje agentura, jsem spoluzakladatel
-- [BMQ](https://bmq.cz/) – systém AI agentů a CRM
+- [bmq.cz](https://bmq.cz/) – moje portfolio
 
 ## Stack
 
