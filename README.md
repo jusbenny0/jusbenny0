@@ -14,7 +14,7 @@ Stavím weby, aplikace a AI automatizace pro reálné klienty.
 
 ## Stack
 
-Next.js · React · TypeScript · Tailwind · PHP · Nette · GSAP · three.js
+Next.js · React · TypeScript · Tailwind · PHP · GSAP · three.js
 
 Homelab na Proxmoxu, vlastní hosting a sítě (SPŠ Prosek, Správa sítí a IT bezpečnost).
 
